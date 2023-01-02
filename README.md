@@ -1,2 +1,2 @@
-# devops
-DevOps infrastructure for the predecos project.
+# security
+Security infrastructure for the predecos project.
