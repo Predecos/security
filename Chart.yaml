@@ -1,0 +1,17 @@
+apiVersion: "v2"
+name: "security"
+version: 0.0.1
+description: "Security infrastructure for the predecos project."
+keywords:
+  - "Security"
+dependencies:
+  - name: "cert-manager"
+    version: "v1.10.1"
+    repository: "https://charts.jetstack.io"
+    alias: "cert-manager"
+    condition: cert-manager.enabled
+maintainers:
+  - name: "Hayden McParlane"
+    email: "hayden.mcparlane@gmail.com"
+    url: "https://github.com/haydenmcp"
+deprecated: false
